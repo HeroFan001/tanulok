@@ -1,0 +1,43 @@
+
+ 1. Az oldal nyelve magyar, 'Tanulók' címsorral, háttere orange-white átmenet!
+    Tartalma egy 90% széles, középre igazított elemben van!
+    Az osztályok és a tanulók listája azonos:
+    - a cím háttere bisque, félkövér betűkkel, vékony szürke kerettel,
+      5px 10px belső margóbal, jobb-felső 10px kerekítéssel,
+    - a lista flex, 10px térközzel, vékony vízszintes brown-orange gördítősávval,
+      háttere rgba(255, 165, 0, 0.25), vékony szürke kerettel (felül nem!),
+      10px belső, és 10px alsó margóval!
+    Az osztályfőnök képe 150x150px, vékony fekete kerettel, 15px kerekítéssel,
+    felette az egérmutató legyen kéz alakú!
+    Ha a kép fölé visszük az egeret, akkor legyen 0px 0px 10px black árnyéka!
+    Az osztálynév gombok 150px szélesek, 5px 0px belső margóval,
+    bisque háttérrel, vékony fekete kerettel, 5px kerekítéssel, kéz mutatóval!
+    A tanulók képe is 150x150px, vékony fekete kerettel, bal-felső kerekítéssel,
+    kéz alakú egérmutatóval, egérmutató alatt 0px 0px 10px black árnyékkal!
+    A név körül is legyen vékony fekete keret, jobb-alsó kerekítéssel!
+    Az űrlap vékony szürke keretű, 10px belső margóval!
+ 2. A felső listába kérjük le milyen osztályok vannak az adatbázisban,
+    majd válasszuk ki az elsőt! A kiválasztott gombja legyen chartreuse színű!
+ 3. Kérjük le a kiválasztott osztályba tartozó tanulók adatait,
+    és a képet meg a nevet jelenítsük meg az alsó listában!
+    Ha rákattintunk egy tanulóra, akkor minden adata jelenjen meg az űrlapon!
+ 4. A 'Felvesz' gomb csak akkor legyen aktív, ha NINCS kiválasztva tanuló!
+    Ha megnyomjuk, akkor vegyen fel az űrlap adataival egy új tanulót!
+    A 'Módosít' gomb csak akkor legyen aktív, ha VAN kiválasztva tanuló!
+    Ha megnyomjuk, akkor módosítsa a kiválasztott tanuló adatait!
+    A 'Töröl' gomb csak akkor legyen aktív, ha VAN kiválasztva tanuló!
+    Ha megnyomjuk, akkor törölje a kiválasztott tanulót!
+ 5. A 'Mégsem' gomb mindig aktív, és alaphelyzetbe hozza az űrlap elemeit
+    (név, kor, kép üres, a nem alapesetben lány)!
+
+ További tesztképek:
+
+ * lány:
+   https://easy-peasy.ai/cdn-cgi/image/quality=70,format=auto,width=300/https://media.easy-peasy.ai/e4dc3b8c-6662-4ccc-899c-b6d97907cacd/16772c5e-b112-46b5-830b-9c0419dfac2d.png
+   https://easy-peasy.ai/cdn-cgi/image/quality=70,format=auto,width=300/https://media.easy-peasy.ai/e58da05f-3ecf-4121-b393-f4467c7d87a5/d3836344-33d1-4176-92f3-8aa2fd283010.png
+   https://easy-peasy.ai/cdn-cgi/image/quality=70,format=auto,width=300/https://media.easy-peasy.ai/12244461-1361-4961-b27d-9cac81422a6b/37f810b7-e2fc-417d-98b3-3f2bbf3d3c5a.png
+ 
+ * fiú:
+   https://easy-peasy.ai/cdn-cgi/image/quality=70,format=auto,width=300/https://media.easy-peasy.ai/54615335-73a2-4e86-bfdd-244879a41232/a44376cc-7a72-4b50-ba98-34e9f09a98e0.png
+   https://easy-peasy.ai/cdn-cgi/image/quality=70,format=auto,width=300/https://media.easy-peasy.ai/0d713f63-598d-4137-8224-d1b3381e7902/9cb9ca72-0e92-4a91-aa4d-047ca5064fdf.png
+   https://easy-peasy.ai/cdn-cgi/image/quality=70,format=auto,width=300/https://media.easy-peasy.ai/5d1d2258-2c8b-48a3-9882-f9d775e41f70/42fe5469-b628-4b93-8999-025aec556559.png
